@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "title": "Pancho | Portfolio",
+    "description": "Final-year Computer Engineering student. Full stack, AI, DevOps and QA."
+  },
+  "nav": { "switchLabel": "Español", "switchHref": "/es" },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Pancho",
+    "role": "Computer Engineering student (UCSE) · Full stack development, AI and DevOps",
+    "intro": "I'm in my final year and I build real projects to show how I work: from requirements gathering to deployment."
+  },
+  "status": {
+    "badge": "Under construction",
+    "text": "This site is under construction. My projects and case studies will be here soon."
+  },
+  "skills": {
+    "title": "What I work with",
+    "items": ["C#", "Go", "Python", "SQL", "PostgreSQL", "MongoDB", "TypeScript", "React", "Next.js"]
+  },
+  "contact": {
+    "title": "Contact",
+    "github": "GitHub"
+  },
+  "footer": "Built with Next.js and deployed on Vercel."
+}

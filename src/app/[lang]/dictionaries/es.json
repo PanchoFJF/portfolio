@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "title": "Pancho | Portfolio",
+    "description": "Estudiante de último año de Ingeniería en Informática. Full stack, IA, DevOps y QA."
+  },
+  "nav": { "switchLabel": "English", "switchHref": "/en" },
+  "hero": {
+    "greeting": "Hola, soy",
+    "name": "Pancho",
+    "role": "Estudiante de Ingeniería en Informática (UCSE) · Desarrollo full stack, IA y DevOps",
+    "intro": "Estoy en el último año de la carrera y armo proyectos reales para mostrar cómo trabajo: desde el relevamiento de requerimientos hasta el despliegue."
+  },
+  "status": {
+    "badge": "En construcción",
+    "text": "Este sitio está en construcción. Pronto vas a encontrar acá mis proyectos y casos de estudio."
+  },
+  "skills": {
+    "title": "Con qué trabajo",
+    "items": ["C#", "Go", "Python", "SQL", "PostgreSQL", "MongoDB", "TypeScript", "React", "Next.js"]
+  },
+  "contact": {
+    "title": "Contacto",
+    "github": "GitHub"
+  },
+  "footer": "Hecho con Next.js y publicado en Vercel."
+}
