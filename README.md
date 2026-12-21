@@ -2,6 +2,8 @@
 
 Sitio personal bilingüe (español / inglés) hecho con **Next.js**, **TypeScript** y **Tailwind CSS**, publicado en **Vercel**.
 
+🌐 **En vivo:** https://francisco-fornari.vercel.app
+
 ## Cómo correrlo en tu compu
 
 ```bash
