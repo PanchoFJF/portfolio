@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "Pancho | Portfolio",
+    "title": "Francisco | Portfolio",
     "description": "Final-year Computer Engineering student. Full stack, AI, DevOps and QA."
   },
   "nav": { "switchLabel": "Español", "switchHref": "/es" },
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "Pancho",
+    "name": "Francisco",
     "role": "Computer Engineering student (UCSE) · Full stack development, AI and DevOps",
     "intro": "I'm in my final year and I build real projects to show how I work: from requirements gathering to deployment."
   },
