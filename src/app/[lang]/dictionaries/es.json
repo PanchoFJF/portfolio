@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "Francisco | Portfolio",
+    "title": "Francisco Fornari | Portfolio",
     "description": "Estudiante de último año de Ingeniería en Informática. Full stack, IA, DevOps y QA."
   },
   "nav": { "switchLabel": "English", "switchHref": "/en" },
   "hero": {
     "greeting": "Hola, soy",
-    "name": "Francisco",
+    "name": "Francisco Fornari",
     "role": "Estudiante de Ingeniería en Informática (UCSE) · Desarrollo full stack, IA y DevOps",
     "intro": "Estoy en el último año de la carrera y armo proyectos reales para mostrar cómo trabajo: desde el relevamiento de requerimientos hasta el despliegue."
   },

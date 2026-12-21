@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "Francisco | Portfolio",
+    "title": "Francisco Fornari | Portfolio",
     "description": "Final-year Computer Engineering student. Full stack, AI, DevOps and QA."
   },
   "nav": { "switchLabel": "Español", "switchHref": "/es" },
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "Francisco",
+    "name": "Francisco Fornari",
     "role": "Computer Engineering student (UCSE) · Full stack development, AI and DevOps",
     "intro": "I'm in my final year and I build real projects to show how I work: from requirements gathering to deployment."
   },
